@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>List Your Property - StudenStay</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+
+    <header class="header">
+        <nav class="navbar">
+            <a href="index.html" class="nav-logo">
+                <img src="nestlyremovebg-preview.png" alt="Nestly">
+                <span>Nestly</span>
+            </a>
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="index.html" class="nav-link">Find a Home</a></li>
+                <li class="nav-item"><a href="host.html" class="nav-link">Host your Home</a></li>
+                <li class="nav-item"><a href="about.html" class="nav-link">About Us</a></li>
+            </ul>
+            <div class="nav-user">
+                <a href="#" class="nav-button">Sign Up</a>
+                <a href="#" class="nav-profile"><i class="fas fa-user-circle"></i></a>
+            </div>
+            <div class="hamburger">
+                <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <div class="listing-form-container">
+            <h1>List Your Property</h1>
+            <p>Fill out the details below to connect with student tenants.</p>
+
+            <form id="listing-form" class="listing-form">
+                <fieldset>
+                    <legend>Basic Information</legend>
+                    <div class="form-group">
+                        <label for="property-title">Property Title</label>
+                        <input type="text" id="property-title" name="title" placeholder="e.g., Modern Self-Contain near Campus Gate" required>
+                    </div>
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <label for="property-type">Property Type</label>
+                            <select id="property-type" name="type" required>
+                                <option value="" disabled selected>Select a type</option>
+                                <option value="single-room">Single Room</option>
+                                <option value="self-contain">Self-Contain</option>
+                                <option value="flat">Apartment / Flat</option>
+                                <option value="bedspace">Bedspace</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="property-price">Price (₦ per year)</label>
+                            <input type="number" id="property-price" name="price" placeholder="e.g., 150000" required>
+                        </div>
+                    </div>
+                    <div class="form-grid">
+                         <div class="form-group">
+                            <label for="property-city">City</label>
+                            <input type="text" id="property-city" name="city" placeholder="e.g., Lagos" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="property-address">Address / Area</label>
+                            <input type="text" id="property-address" name="address" placeholder="e.g., Akoka, Yaba" required>
+                        </div>
+                    </div>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Property Details</legend>
+                    <div class="form-group">
+                        <label for="property-description">Description</label>
+                        <textarea id="property-description" name="description" rows="5" placeholder="Describe your property in detail. Mention key features like power supply, water availability, and proximity to landmarks."></textarea>
+                    </div>
+                    <div class="form-group">
+                        <label>Amenities</label>
+                        <div class="amenities-grid">
+                            <div class="amenity-option"><input type="checkbox" id="wifi" name="amenities" value="WiFi"><label for="wifi">WiFi</label></div>
+                            <div class="amenity-option"><input type="checkbox" id="ac" name="amenities" value="AC"><label for="ac">Air Conditioning</label></div>
+                            <div class="amenity-option"><input type="checkbox" id="generator" name="amenities" value="Generator"><label for="generator">Generator</label></div>
+                            <div class="amenity-option"><input type="checkbox" id="water" name="amenities" value="Water"><label for="water">Constant Water</label></div>
+                            <div class="amenity-option"><input type="checkbox" id="security" name="amenities" value="Security"><label for="security">Security</label></div>
+                            <div class="amenity-option"><input type="checkbox" id="kitchen" name="amenities" value="Kitchen"><label for="kitchen">Kitchen Access</label></div>
+                            <div class="amenity-option"><input type="checkbox" id="parking" name="amenities" value="Parking"><label for="parking">Parking Space</label></div>
+                            <div class="amenity-option"><input type="checkbox" id="fenced" name="amenities" value="Fenced"><label for="fenced">Fenced & Gated</label></div>
+                        </div>
+                    </div>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Upload Photos</legend>
+                    <div class="form-group">
+                        <label for="property-images">Select up to 5 images. The first image will be the main cover photo.</label>
+                        <input type="file" id="property-images" name="images" accept="image/png, image/jpeg" multiple>
+                        <div id="image-previews" class="image-previews"></div>
+                    </div>
+                </fieldset>
+                
+                <fieldset>
+                    <legend>Your Contact Details</legend>
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <label for="landlord-name">Full Name</label>
+                            <input type="text" id="landlord-name" name="landlordName" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="landlord-phone">Phone Number</label>
+                            <input type="tel" id="landlord-phone" name="landlordPhone" required>
+                        </div>
+                    </div>
+                </fieldset>
+
+                <button type="submit" class="submit-btn">Submit Listing</button>
+            </form>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+             <div class="footer-section"><h4>Support</h4><ul><li><a href="#">Help Center</a></li><li><a href="#">Contact Us</a></li><li><a href="#">Cancellation options</a></li></ul></div>
+            <div class="footer-section"><h4>Company</h4><ul><li><a href="#">About Us</a></li><li><a href="#">Careers</a></li><li><a href="#">Terms of Service</a></li></ul></div>
+            <div class="footer-section"><h4>Contact</h4><div class="social-icons"><a href="#"><i class="fab fa-facebook-f"></i></a><a href="#"><i class="fab fa-twitter"></i></a><a href="#"><i class="fab fa-instagram"></i></a></div></div>
+        </div>
+        <div class="footer-bottom">&copy; 2025 StudenStay. All rights reserved.</div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

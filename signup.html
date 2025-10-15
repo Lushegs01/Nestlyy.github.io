@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up - StudenStay</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+
+    <main class="minimalist-auth-page">
+        <div class="minimalist-auth-container">
+            <a href="index.html" class="auth-logo">
+                <img src="nestlyremovebg-preview.png" alt="Nestly">
+                <span>Nestly</span>
+            </a>
+
+            <div class="auth-header">
+                <h1>Create an account</h1>
+                <p>Already a member? <a href="#">Log In</a></p>
+            </div>
+
+            <form id="signup-form" class="auth-form">
+                <div class="form-grid">
+                    <div class="form-group">
+                        <label for="first-name">First Name</label>
+                        <input type="text" id="first-name" name="firstName" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="last-name">Last Name</label>
+                        <input type="text" id="last-name" name="lastName" required>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" name="password" required>
+                </div>
+                
+                <div class="form-group">
+                    <label>Register as a</label>
+                    <div class="role-selector">
+                        <input type="radio" id="role-student" name="role" value="student" checked>
+                        <label for="role-student" class="role-option">Student</label>
+                        
+                        <input type="radio" id="role-landlord" name="role" value="landlord">
+                        <label for="role-landlord" class="role-option">Landlord</label>
+                    </div>
+                </div>
+
+                <button type="submit" class="submit-btn">Create Account</button>
+
+                <div class="form-group terms">
+                    <p>By creating an account, you agree to our <a href="#">Terms</a> and <a href="#">Privacy Policy</a>.</p>
+                </div>
+            </form>
+        </div>
+    </main>
+    
+</body>
+</html>

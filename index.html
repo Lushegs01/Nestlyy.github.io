@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nestly- Student Housing Rentals</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://kit.fontawesome.com/ecde932260.js" crossorigin="anonymous"></script>
+<body>
+
+    <header class="header">
+        <nav class="navbar">
+            <a href="#" class="nav-logo">
+                <img src="nestlyremovebg-preview.png" alt="Nestly.">
+                <span>Nestly.</span>
+            </a>
+            <div class="nav-search-mobile">
+                <i class="fas fa-search"></i>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="signup.html" class="nav-link">Find a Home</a></li>
+                <li class="nav-item"><a href="host.html" class="nav-link">Host your Home</a></li>
+                <li class="nav-item"><a href="about.html" class="nav-link">About Us</a></li>
+            </ul>
+            <div class="nav-user">
+                <a href="#" class="nav-button">Sign Up</a>
+                <a href="#" class="nav-profile">
+                    <i class="fas fa-user-circle"></i>
+                </a>
+            </div>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero-section">
+            <div class="hero-content">
+                <h1>Find Your Student Hostel, Hassle-Free.</h1>
+                <p>Discover verified student hostels near your campus without agent fees.</p>
+            </div>
+            <div class="search-container">
+                <div class="search-bar">
+                    <div class="search-item">
+                        <label>Location</label>
+                        <input type="text" placeholder="e.g., FUNAAB">
+                    </div>
+                    <div class="search-item">
+                        <label>Move-in Date</label>
+                        <input type="date">
+                    </div>
+                    <div class="search-item">
+                        <label>Price Range</label>
+                        <select>
+                            <option>Any</option>
+                            <option>₦50k - ₦100k</option>
+                            <option>₦100k - ₦200k</option>
+                            <option>₦200k+</option>
+                        </select>
+                    </div>
+                    <div class="search-button-wrapper">
+                        <button class="search-button">
+                            <i class="fas fa-search"></i>
+                            <span>Search</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="listings-container">
+            <h2>Featured Student Homes</h2>
+            <div class="listings-grid">
+                <div class="card">
+                    <img src="images/house1.jpg" alt="Student apartment near campus">
+                    <div class="card-content">
+                        <div class="card-title">
+                            <h3>Modern 1-Bedroom Flat</h3>
+                            <div class="rating">
+                                <i class="fas fa-star"></i> 4.85
+                            </div>
+                        </div>
+                        <p class="location">Yaba, Lagos</p>
+                        <p class="price"><strong>₦150,000</strong> / year</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="images/house2.jpg" alt="Shared student room">
+                    <div class="card-content">
+                         <div class="card-title">
+                            <h3>Shared Room in Student Hostel</h3>
+                             <div class="rating">
+                                <i class="fas fa-star"></i> 4.50
+                            </div>
+                        </div>
+                        <p class="location">Akoka, Lagos</p>
+                        <p class="price"><strong>₦80,000</strong> / year</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="images/house3.jpg" alt="Self-contained student apartment">
+                    <div class="card-content">
+                         <div class="card-title">
+                            <h3>Cozy Self-Contain</h3>
+                             <div class="rating">
+                                <i class="fas fa-star"></i> 4.70
+                            </div>
+                        </div>
+                        <p class="location">Ikeja, Lagos</p>
+                        <p class="price"><strong>₦120,000</strong> / year</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="images/house4.jpg" alt="Studio apartment for students">
+                    <div class="card-content">
+                         <div class="card-title">
+                            <h3>Spacious Studio Apartment</h3>
+                             <div class="rating">
+                                <i class="fas fa-star"></i> 4.92
+                            </div>
+                        </div>
+                        <p class="location">Surulere, Lagos</p>
+                        <p class="price"><strong>₦200,000</strong> / year</p>
+                    </div>
+                </div>
+                 <div class="card">
+                    <img src="images/house5.jpg" alt="Student apartment">
+                    <div class="card-content">
+                        <div class="card-title"><h3>2-Bedroom Shared Apartment</h3><div class="rating"><i class="fas fa-star"></i> 4.65</div></div>
+                        <p class="location">Lekki Phase 1, Lagos</p>
+                        <p class="price"><strong>₦250,000</strong> / year</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="images/house6.jpg" alt="Student home">
+                    <div class="card-content">
+                        <div class="card-title"><h3>Single Room with Kitchenette</h3><div class="rating"><i class="fas fa-star"></i> 4.40</div></div>
+                        <p class="location">Gbagada, Lagos</p>
+                        <p class="price"><strong>₦95,000</strong> / year</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>Support</h4>
+                <ul>
+                    <li><a href="#">Help Center</a></li>
+                    <li><a href="#">Contact Us</a></li>
+                    <li><a href="#">Cancellation options</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Company</h4>
+                <ul>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Careers</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Contact</h4>
+                 <div class="social-icons">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            &copy; 2025 Nestly. All rights reserved.
+        </div>
+    </footer>
+
+
+    <script src="script.js"></script>
+    <script src="https://kit.fontawesome.com/your-fontawesome-kit.js"></script> </body>
+</html>
